@@ -1,0 +1,2 @@
+# trustadoma-clone
+optional.
